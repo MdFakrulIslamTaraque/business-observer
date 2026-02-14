@@ -1,0 +1,47 @@
+# .gitignore for Business Observer
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Client Data (sensitive)
+clients/*/data/raw/*
+clients/*/data/processed/*
+clients/*/data/archive/*
+clients/*/analysis/*
+
+# BUT keep the directory structure
+!clients/*/data/raw/.gitkeep
+!clients/*/data/processed/.gitkeep  
+!clients/*/data/archive/.gitkeep
+!clients/*/analysis/.gitkeep
+
+# Client context (may contain business info)
+clients/*/context/*.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keep structure files
+!README.md
+!.gitkeep
